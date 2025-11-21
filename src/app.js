@@ -2,7 +2,7 @@ import express from 'express'
 import cors from 'cors'
 import cookieParser from 'cookie-parser'
 
-
+// initialize the app and basic middlewares
 const app = express();
 app.use(express.json());
 app.use(cookieParser());
